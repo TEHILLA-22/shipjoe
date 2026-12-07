@@ -36,7 +36,7 @@ export function Footer() {
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-stone-400">Contact</p>
           <ul className="mt-4 space-y-3 text-sm text-stone-300">
             <li>Email</li>
-            <li><a href="mailto:info@embridgelogistics.com" className="hover:text-white">info@embridgelogistics.com</a></li>
+            <li><a href="mailto:info@embridgelogistics.co.uk" className="hover:text-white">info@embridgelogistics.co.uk</a></li>
             <li>Phone</li>
             <li><a href="tel:+2349069705959" className="hover:text-white">+234 9069 705 959</a></li>
            <div className="cursor-pointer">
